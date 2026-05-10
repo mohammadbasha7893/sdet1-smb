@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="day1.lab002">
+      <class name="day2.lab001">
         <methods>
-          <include name="getapi"/>
+          <include name="test1"/>
         </methods>
-      </class> <!-- day1.lab002 -->
+      </class> <!-- day2.lab001 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
